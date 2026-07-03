@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>★彡 alfnsas's profile 彡★ // тусовка forever</title>
+<style>
+        @import url('https://fonts.googleapis.com/css2?family=VT323&family=Press+Start+2P&display=swap');
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-image: url('https://i.pinimg.com/originals/f2/ff/82/f2ff82037fcc5a2305be0ee82d79e893.gif');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            border: 10px solid transparent;
+            border-image: linear-gradient(45deg, #FF0000, #FFA500, #FFFF00, #008000, #0000FF, #800080) 1;
+            animation: rainbowBorder 30s linear infinite;
+            cursor: url('https://cur.cursors-4u.net/cursors/cur-2/cur161.cur'), auto;
+            font-family: 'Comic Sans MS', sans-serif;
+        }
+
+        @keyframes rainbowBorder {
+            0% { background-position: 100%; }
+            100% { background-position: 0%; }
+        }
+
+        .marquee-top {
+            width: 100%;
+            background: repeating-linear-gradient(45deg, #000, #000 10px, #ffcc00 10px, #ffcc00 20px);
+            color: #fff;
+            font-family: 'Press Start 2P', monospace;
+            font-size: 0.7em;
+            padding: 6px 0;
+            white-space: nowrap;
+            overflow: hidden;
+            position: relative;
+            box-shadow: 0 0 15px #ff00ff;
+        }
+
+        .marquee-top span {
+            display: inline-block;
+            padding-left: 100%;
+            animation: marquee 22s linear infinite;
+            text-shadow: 2px 2px #ff00ff;
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }
+
+        .welcome-text {
+            font-family: 'VT323', monospace;
+            font-size: 3em;
+            text-align: center;
+            margin-top: 15px;
+            background-image: linear-gradient(45deg, #FF0000, #FFA500, #FFFF00, #008000, #0000FF, #800080);
+            -webkit-background-clip: text;
+            color: transparent;
+            animation: rainbowText 10s linear infinite;
+            position: relative;
+            text-shadow: 0 0 10px #fff;
+            z-index: 5;
+        }
+
+        @keyframes rainbowText {
+            0% { background-position: 100%; }
+            100% { background-position: 0%; }
+        }
+
+        .under-construction {
+            width: 100%;
+            max-width: 600px;
+            image-rendering: pixelated;
+            margin: 6px 0;
+        }
+
+        .myspace-container {
+            width: 92%;
+            max-width: 780px;
+            background: #d6c9ff;
+            border: 4px double #ff00ff;
+            box-shadow: 0 0 25px #ff00ff, inset 0 0 15px rgba(255,255,255,0.6);
+            margin: 15px 0 40px 0;
+            position: relative;
+            z-index: 2;
+        }
+
+        .table-header {
+            background: linear-gradient(90deg, #ff00ff, #6600ff, #00ccff);
+            color: #fff;
+            font-family: 'VT323', monospace;
+            font-size: 1.6em;
+            padding: 8px 12px;
+            border-bottom: 3px solid #fff;
+            text-shadow: 2px 2px #000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .table-header img {
+            height: 24px;
+            image-rendering: pixelated;
+        }
+
+        .profile-body {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 14px;
+            gap: 14px;
+            background: repeating-linear-gradient(0deg, #eee0ff, #eee0ff 2px, #d6c9ff 2px, #d6c9ff 4px);
+        }
+
+        .pfp-box {
+            flex: 0 0 190px;
+            background: #fff;
+            border: 3px solid #6600ff;
+            padding: 8px;
+            text-align: center;
+            box-shadow: 4px 4px 0 #000;
+        }
+
+        .pfp-box img {
+            width: 100%;
+            border: 2px solid #000;
+        }
+
+        .pfp-box .status {
+            font-family: 'VT323', monospace;
+            font-size: 1.3em;
+            color: #ff0066;
+            margin-top: 6px;
+        }
+
+        .online-dot {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            background: #00ff00;
+            border-radius: 50%;
+            box-shadow: 0 0 8px #00ff00;
+            animation: blink 1.2s infinite;
+            margin-right: 4px;
+        }
+
+        @keyframes blink {
+            50% { opacity: 0.2; }
+        }
+
+        .info-box {
+            flex: 1 1 300px;
+            background: #fff;
+            border: 3px solid #6600ff;
+            padding: 10px 14px;
+            box-shadow: 4px 4px 0 #000;
+            font-family: 'VT323', monospace;
+            font-size: 1.25em;
+            color: #330066;
+        }
+
+        .info-box h3 {
+            font-family: 'Press Start 2P', monospace;
+            font-size: 0.75em;
+            color: #ff00ff;
+            border-bottom: 2px dashed #ff00ff;
+            padding-bottom: 6px;
+            margin-top: 0;
+        }
+
+        .mood-tag {
+            display: inline-block;
+            background: #ffe600;
+            border: 2px solid #000;
+            padding: 2px 8px;
+            font-family: 'Press Start 2P', monospace;
+            font-size: 0.55em;
+            transform: rotate(-3deg);
+            margin: 3px;
+        }
+
+        .comments-section {
+            padding: 12px 14px 20px 14px;
+        }
+
+        .comments-section h2 {
+            font-family: 'VT323', monospace;
+            font-size: 1.8em;
+            color: #fff;
+            background: #6600ff;
+            padding: 6px 10px;
+            text-shadow: 2px 2px #000;
+        }
+
+        .comment {
+            background: #fff;
+            border: 2px solid #999;
+            display: flex;
+            gap: 10px;
+            padding: 8px;
+            margin-bottom: 10px;
+            box-shadow: 3px 3px 0 rgba(0,0,0,0.3);
+        }
+
+        .comment img {
+            width: 60px;
+            height: 60px;
+            border: 2px solid #000;
+            image-rendering: pixelated;
+        }
+
+        .comment-text {
+            font-family: 'VT323', monospace;
+            font-size: 1.2em;
+            color: #222;
+        }
+
+        .comment-text .username {
+            color: #ff00ff;
+            font-weight: bold;
+        }
+
+        .comment-text .date {
+            display: block;
+            font-size: 0.75em;
+            color: #999;
+        }
+
+        ul.linkbox {
+            list-style-type: none;
+            text-align: center;
+            padding: 0;
+            margin: 10px 0;
+        }
+
+        a {
+            font-family: 'Comic Sans MS', sans-serif;
+            font-size: 1.5em;
+            color: #00FF00;
+            text-decoration: none;
+            transition: color 0.3s, text-shadow 0.3s;
+        }
+
+        a:hover {
+            color: #FF00FF;
+            text-shadow: 0 0 10px #FF00FF, 0 0 20px #FF00FF;
+        }
+
+        .socials-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            padding: 12px;
+        }
+
+        .social-chip {
+            font-family: 'VT323', monospace;
+            font-size: 1.3em;
+            background: #000;
+            color: #0ff;
+            border: 2px solid #0ff;
+            padding: 6px 14px;
+            box-shadow: 0 0 8px #0ff;
+            text-decoration: none;
+        }
+
+        .social-chip:hover {
+            background: #0ff;
+            color: #000;
+            text-shadow: none;
+        }
+
+        .social-chip.psn { color: #00d4ff; border-color: #00d4ff; box-shadow: 0 0 8px #00d4ff; }
+        .social-chip.insta { color: #ff00aa; border-color: #ff00aa; box-shadow: 0 0 8px #ff00aa; }
+        .social-chip.tumblr { color: #7ad0ff; border-color: #7ad0ff; box-shadow: 0 0 8px #7ad0ff; }
+        .social-chip.msn { color: #00ff00; border-color: #00ff00; box-shadow: 0 0 8px #00ff00; }
+
+        .ps3-banner {
+            width: 92%;
+            max-width: 780px;
+            background: linear-gradient(180deg, #001a33, #000);
+            border: 3px solid #00aaff;
+            box-shadow: 0 0 20px #00aaff;
+            color: #fff;
+            font-family: 'VT323', monospace;
+            padding: 14px;
+            margin-bottom: 20px;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .ps3-banner .xmb-title {
+            font-family: 'Press Start 2P', monospace;
+            font-size: 0.8em;
+            color: #00d4ff;
+            text-shadow: 0 0 10px #00d4ff;
+            margin-bottom: 10px;
+            letter-spacing: 3px;
+        }
+
+        .xmb-row {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            flex-wrap: wrap;
+            font-size: 1.2em;
+        }
+
+        .xmb-item {
+            opacity: 0.6;
+        }
+
+        .xmb-item.active {
+            opacity: 1;
+            color: #00d4ff;
+            text-shadow: 0 0 8px #00d4ff;
+            transform: scale(1.15);
+            display: inline-block;
+        }
+
+        .trophy-row {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 10px;
+            font-size: 0.9em;
+        }
+
+        .badge {
+            border: 1px solid #444;
+            padding: 3px 8px;
+            background: #111;
+        }
+
+        .badge.plat { color: #b9f2ff; }
+        .badge.gold { color: #ffd700; }
+        .badge.silver { color: #c0c0c0; }
+        .badge.bronze { color: #cd7f32; }
+
+        .top-friends {
+            width: 92%;
+            max-width: 780px;
+            background: #fff;
+            border: 3px solid #6600ff;
+            box-shadow: 4px 4px 0 #000;
+            margin-bottom: 25px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .top-friends h2 {
+            font-family: 'VT323', monospace;
+            font-size: 1.8em;
+            color: #fff;
+            background: #ff00ff;
+            padding: 6px 10px;
+            margin: 0;
+            text-shadow: 2px 2px #000;
+        }
+
+        .friends-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+            gap: 10px;
+            padding: 14px;
+        }
+
+        .friend {
+            text-align: center;
+            font-family: 'VT323', monospace;
+            font-size: 1em;
+            color: #330066;
+        }
+
+        .friend img {
+            width: 100%;
+            border: 2px solid #000;
+            box-shadow: 2px 2px 0 #999;
+            image-rendering: pixelated;
+        }
+
+        .music-player {
+            width: 92%;
+            max-width: 780px;
+            background: #111;
+            border: 3px solid #ff00ff;
+            box-shadow: 0 0 20px #ff00ff;
+            color: #0f0;
+            font-family: 'VT323', monospace;
+            padding: 12px 16px;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1.3em;
+            position: relative;
+            z-index: 2;
+        }
+
+        .eq-bars {
+            display: flex;
+            gap: 2px;
+            align-items: flex-end;
+            height: 20px;
+        }
+
+        .eq-bars span {
+            width: 4px;
+            background: #0f0;
+            animation: eq 0.8s infinite ease-in-out;
+        }
+
+        .eq-bars span:nth-child(1) { height: 60%; animation-delay: 0s; }
+        .eq-bars span:nth-child(2) { height: 100%; animation-delay: 0.2s; }
+        .eq-bars span:nth-child(3) { height: 40%; animation-delay: 0.4s; }
+        .eq-bars span:nth-child(4) { height: 80%; animation-delay: 0.1s; }
+        .eq-bars span:nth-child(5) { height: 50%; animation-delay: 0.3s; }
+
+        @keyframes eq {
+            0%, 100% { height: 20%; }
+            50% { height: 100%; }
+        }
+
+        .bouncing-img {
+            position: absolute;
+            width: 200px;
+            height: 100px;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .glitch {
+            position: relative;
+            color: white;
+            font-size: 1.5em;
+            animation: glitch 2s infinite;
+            z-index: 3;
+        }
+
+        @keyframes glitch {
+            0%, 100% { text-shadow: 1px 1px #ff00ff, -1px -1px #00ffff; }
+            50% { text-shadow: -1px 1px #ff00ff, 1px -1px #00ffff; }
+        }
+
+        .floating-img {
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            animation: float 6s ease-in-out infinite;
+            z-index: 1;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0); }
+        }
+
+        .footer-stamp {
+            font-family: 'Press Start 2P', monospace;
+            font-size: 0.6em;
+            color: #fff;
+            text-align: center;
+            padding: 20px 10px 40px 10px;
+            text-shadow: 2px 2px #ff00ff;
+            z-index: 2;
+            position: relative;
+        }
+
+        .stamps-row {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-top: 10px;
+        }
+
+        .stamps-row img {
+            height: 32px;
+            image-rendering: pixelated;
+            border: 1px solid #fff;
+        }
+</style>
+</head>
+
+<body>
+
+    <div class="marquee-top"><span>★彡 SEJA BEM VINDO(A) AO MEU PERFIL 彡★ NÃO ROUBE MEUS LAYOUTS ★ CROMBIE SEMPRE ★ PS3 4EVER ★ цой жив ★ ADICIONA AÍ ★彡</span></div>
+
+    <p class="welcome-text">welcome 2 my page!!</p>
+
+    <img class="under-construction" src="https://i.pinimg.com/originals/62/2a/e8/622ae83a4c93dd6b40f42cd75e75c53e.gif" alt="under construction">
+
+    <div class="ps3-banner">
+        <div class="xmb-title">◆ XMB™ &nbsp; PLAYSTATION®3 &nbsp; SYSTEM SOFTWARE ◆</div>
+        <div class="xmb-row">
+            <span class="xmb-item">Users</span>
+            <span class="xmb-item">Settings</span>
+            <span class="xmb-item active">▶ Games ◀</span>
+            <span class="xmb-item">Music</span>
+            <span class="xmb-item">Video</span>
+            <span class="xmb-item">PS Store</span>
+            <span class="xmb-item">Friends</span>
+        </div>
+    </div>
+
+    <div class="myspace-container">
+        <div class="table-header">
+            <span>✧ alfnsas's Profile ✧</span>
+            <img src="https://i.pinimg.com/originals/0f/71/6c/0f716cf9b7e34c22c53c5d5dd7a2fc9c.gif" alt="star">
+        </div>
+        <div class="profile-body">
+            <div class="pfp-box">
+                <img src="https://media.tenor.com/KfVmY4OMpV8AAAAM/kino-viktor-tsoi.gif" alt="foto de perfil">
+                <div class="status"><span class="online-dot"></span>online agora</div>
+                <div class="mood-tag">mood: nostálgico</div>
+                <div class="mood-tag">ouvindo: Kino</div>
+            </div>
+            <div class="info-box">
+                <h3>SOBRE MIM</h3>
+                <p>oiee!! bem vindo ao meu cantinho da internet ✨ cresci jogando PS3 até altas horas, era só emo/scene phase + fone de ouvido gigante. saudade dos fóruns, do MSN Messenger e de baixar música pirateada no Baixaki lol.</p>
+                <h3>INTERESSES ANOS 2010</h3>
+                <p>Tumblr core, filtro Instagram (o antigo, sem stories), Xbox 360 vs PS3 (ps3 sempre venceu), fone de ouvido colorido, hoodie, skinny jeans, franjinha lateral, Vine (rip), fanfic no Wattpad</p>
+            </div>
+        </div>
+
+        <div class="socials-grid">
+            <a class="social-chip insta" href="https://www.instagram.com/alfnsas" target="_blank" rel="noopener noreferrer">📸 instagram: @alfnsas</a>
+            <a class="social-chip" href="https://open.spotify.com/playlist/79BWbZ2v6gS2lPJBjoVbT6?si=bace85b46f6c4e7d" target="_blank" rel="noopener noreferrer">🎧 spotify!!1</a>
+            <a class="social-chip psn" href="#">🎮 PSN: alfnsas_ps3</a>
+            <a class="social-chip tumblr" href="#">📓 tumblr</a>
+            <a class="social-chip msn" href="#">💬 MSN (offline forever)</a>
+            <a class="social-chip" href="#">👻 formspring (rip)</a>
+        </div>
+
+        <ul class="linkbox">
+            <li><a href="">----------</a></li>
+            <li><a href="">???</a></li>
+            <li><a href="">???</a></li>
+            <li><a href="">--------</a></li>
+        </ul>
+
+        <div class="comments-section">
+            <h2>💬 recadinhos</h2>
+
+            <div class="comment">
+                <img src="https://media.tenor.com/EQPhtgowWHwAAAAM/danger-zone.gif" alt="avatar">
+                <div class="comment-text">
+                    <span class="username">xX_gamerPS3_Xx</span> disse: aee mano vc ainda tá on no PS3?? bora jogar hj a noite kkkkk
+                    <span class="date">postado há 2 dias atrás</span>
+                </div>
+            </div>
+
+            <div class="comment">
+                <img src="https://media.tenor.com/KfVmY4OMpV8AAAAM/kino-viktor-tsoi.gif" alt="avatar">
+                <div class="comment-text">
+                    <span class="username">emo.girl2011</span> disse: teu layout ficou perfeito omg, seguindo no insta jaaa 💜
+                    <span class="date">postado há 4 dias atrás</span>
+                </div>
+            </div>
+
+            <div class="comment">
+                <img src="https://i.pinimg.com/originals/0f/71/6c/0f716cf9b7e34c22c53c5d5dd7a2fc9c.gif" alt="avatar">
+                <div class="comment-text">
+                    <span class="username">tsoi4ever</span> disse: цой жив !!! curti demais a homenagem no topo da página 🖤
+                    <span class="date">postado há 1 semana atrás</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="top-friends">
+        <h2>★ top 8 amigos ★</h2>
+        <div class="friends-grid">
+            <div class="friend"><img src="https://media.tenor.com/EQPhtgowWHwAAAAM/danger-zone.gif" alt="amigo">amigo01</div>
+            <div class="friend"><img src="https://media.tenor.com/KfVmY4OMpV8AAAAM/kino-viktor-tsoi.gif" alt="amigo">tsoi_fan</div>
+            <div class="friend"><img src="https://i.pinimg.com/originals/0f/71/6c/0f716cf9b7e34c22c53c5d5dd7a2fc9c.gif" alt="amigo">starzz</div>
+            <div class="friend"><img src="https://media.tenor.com/EQPhtgowWHwAAAAM/danger-zone.gif" alt="amigo">gamerps3</div>
+            <div class="friend"><img src="https://media.tenor.com/KfVmY4OMpV8AAAAM/kino-viktor-tsoi.gif" alt="amigo">luzinha</div>
+            <div class="friend"><img src="https://i.pinimg.com/originals/0f/71/6c/0f716cf9b7e34c22c53c5d5dd7a2fc9c.gif" alt="amigo">xoxo</div>
+            <div class="friend"><img src="https://media.tenor.com/EQPhtgowWHwAAAAM/danger-zone.gif" alt="amigo">v1ny</div>
+            <div class="friend"><img src="https://media.tenor.com/KfVmY4OMpV8AAAAM/kino-viktor-tsoi.gif" alt="amigo">n0stalgia</div>
+        </div>
+    </div>
+
+    <div class="music-player">
+        <div class="eq-bars"><span></span><span></span><span></span><span></span><span></span></div>
+        <span>▶ tocando agora: playlist do spotify (clica lá em cima) — volume no talo 🔊</span>
+    </div>
+
+    <img id="bouncing-img" class="bouncing-img" src="https://danpoynor.com/static/portfolio/images/content/adteractive-free-xbox-360-hotchick-720x300.gif" alt="Bouncing Image">
+    <img class="floating-img" src="https://media.tenor.com/EQPhtgowWHwAAAAM/danger-zone.gif" style="top: 900px; left: 50px;" alt="Floating Image">
+    <img class="floating-img" src="https://media.tenor.com/KfVmY4OMpV8AAAAM/kino-viktor-tsoi.gif" style="top: 950px; left: 700px;" alt="Floating Image">
+
+    <div class="footer-stamp">
+        © 2010-2026 alfnsas ★ best viewed no Internet Explorer 6 em 1024x768 ★ layout feito com muito ❤ e Comic Sans
+        <div class="stamps-row">
+            <img src="https://i.pinimg.com/originals/62/2a/e8/622ae83a4c93dd6b40f42cd75e75c53e.gif" alt="stamp">
+            <img src="https://i.pinimg.com/originals/0f/71/6c/0f716cf9b7e34c22c53c5d5dd7a2fc9c.gif" alt="stamp">
+        </div>
+    </div>
+
+    <script>
+        const img = document.getElementById('bouncing-img');
+        const viewportWidth = window.innerWidth;
+        const viewportHeight = window.innerHeight;
+
+        let x = Math.random() * (viewportWidth - 50);
+        let y = Math.random() * (viewportHeight - 25);
+        let dx = 2;
+        let dy = 2;
+
+        function moveImage() {
+            x += dx;
+            y += dy;
+
+            if (x <= 0 || x + img.offsetWidth >= viewportWidth) {
+                dx *= -1;
+            }
+            if (y <= 0 || y + img.offsetHeight >= viewportHeight) {
+                dy *= -1;
+            }
+
+            img.style.left = x + 'px';
+            img.style.top = y + 'px';
+
+            requestAnimationFrame(moveImage);
+        }
+
+        moveImage();
+    </script>
+
+    <iframe width="0" height="0" src="https://www.youtube.com/embed/B7hcEhJ_CVw?loop=1&autoplay=1&controls=0&start=0&playlist=B7hcEhJ_CVw&" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</body>
+</html>
